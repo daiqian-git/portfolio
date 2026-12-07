@@ -1,0 +1,6 @@
+{
+  "encodingFiles": ["deploy/setup.ps1", "deploy/部署菜单.bat"],
+  "requiredFiles": ["deploy/setup.ps1", "deploy/部署菜单.bat", "config.example.json", "config.json"],
+  "configTemplate": "config.example.json",
+  "configActual": "config.json"
+}

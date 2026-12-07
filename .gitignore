@@ -1,0 +1,17 @@
+# 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 密钥配置，禁止提交
+.env
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+
+# 演示样例与报告产物（可由 make_samples.py / run_demo.py 重建）
+delivery-validator-demo/samples/
+delivery-validator-demo/reports/
